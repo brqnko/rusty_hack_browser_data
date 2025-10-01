@@ -1,0 +1,13 @@
+[package]
+name = "hack-browser-data"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+camino = "1.1"
+clap = { version = "4.5", features = ["derive"] }
+env_logger = "0.11"
+log = "0.4"
+rusty_hack_browser_data = { path = "../" }
+strum = "0.26"
